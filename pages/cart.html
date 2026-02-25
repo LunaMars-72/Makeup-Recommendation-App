@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' http: https: data:">
+  <title>My Cart</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <h1>Makeup For Me</h1>
+    <a href="index.html">Home</a>
+    <a href="cart.html">My Cart</a>
+  </nav>
+
+  <!-- Cart Summary -->
+  <div class="cart-summary">
+    <h2>My Cart</h2>
+    <p id="totalItems">Total Items: 0</p>
+    <p id="totalPrice">Total Price: $0.00</p>
+  </div>
+
+<!-- Statistics & Calculations -->
+<div class="stats-section">
+  <h3>Cart Statistics</h3>
+  <div class="stats-grid">
+    <div class="stat-card">
+      <p class="stat-label">Total Items</p>
+      <p class="stat-value" id="statTotal">0</p>
+    </div>
+    <div class="stat-card">
+      <p class="stat-label">Total Price</p>
+      <p class="stat-value" id="statTotalPrice">$0.00</p>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Cart Items List (READ, UPDATE, DELETE) -->
+  <div id="cartList" class="cart-list">
+    <p>Your cart is empty.</p>
+  </div>
+
+  <script src="../js/cart.js"></script>
+</body>
+</html>
